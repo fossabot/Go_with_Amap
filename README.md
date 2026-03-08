@@ -5,6 +5,7 @@
 <div align="center">
 
 [![license](https://img.shields.io/github/license/RiverKawa271828/Go_with_Amap)](https://github.com/RiverKawa271828/Go_with_Amap/blob/master/LICENSE)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FRiverKawa271828%2FGo_with_Amap.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FRiverKawa271828%2FGo_with_Amap?ref=badge_shield)
 
 </div>
 
@@ -447,3 +448,7 @@ GPL-3.0-only
 **作者**: River  
 **项目地址**: https://github.com/RiverKawa271828/Go_with_Amap  
 **仅供学习使用，否则后果自负！**
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FRiverKawa271828%2FGo_with_Amap.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FRiverKawa271828%2FGo_with_Amap?ref=badge_large)
